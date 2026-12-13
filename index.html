@@ -137,6 +137,17 @@
     background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 13px;
   }
 
+  /* history (연혁) */
+  .timeline{list-style:none;margin:0 auto;padding:0;max-width:760px;position:relative;}
+  .timeline::before{content:'';position:absolute;left:101px;top:8px;bottom:8px;width:2px;background:var(--line);}
+  .tl-item{display:flex;gap:30px;position:relative;padding:0 0 24px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-year{flex:0 0 88px;text-align:right;font-size:.9rem;font-weight:800;color:var(--teal-2);padding-top:2px;}
+  .tl-item::before{content:'';position:absolute;left:96px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px var(--card);}
+  .tl-body{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;}
+  .tl-body h3{margin:0 0 4px;font-size:1rem;color:var(--navy);}
+  .tl-body p{margin:0;font-size:.9rem;color:var(--muted);}
+
   /* services */
   .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
   .card{
@@ -219,6 +230,12 @@
     h1{font-size:2rem;}
   }
   @media (max-width:560px){
+    .timeline::before{left:7px;}
+    .tl-item{flex-direction:column;gap:6px;padding-left:28px;}
+    .tl-item::before{left:2px;}
+    .tl-year{flex:none;text-align:left;}
+  }
+  @media (max-width:560px){
     .card-grid,.audience-grid,.portfolio-grid{grid-template-columns:1fr;}
     .stat-row{grid-template-columns:1fr;}
     .footer-grid{flex-direction:column;}
@@ -235,6 +252,7 @@
     <nav class="links" id="navLinks">
       <a href="#about" data-ko>회사소개</a><a href="#about" data-en>About</a>
       <a href="#founder" data-ko>대표소개</a><a href="#founder" data-en>Founder</a>
+      <a href="#history" data-ko>연혁</a><a href="#history" data-en>History</a>
       <a href="#services" data-ko>사업영역</a><a href="#services" data-en>Services</a>
       <a href="#portfolio" data-ko>개발사례</a><a href="#portfolio" data-en>Work</a>
       <a href="#contact" data-ko>문의하기</a><a href="#contact" data-en>Contact</a>
@@ -247,6 +265,7 @@
   <nav class="mobile-links" id="mobileLinks">
     <a href="#about" data-ko>회사소개</a><a href="#about" data-en>About</a>
     <a href="#founder" data-ko>대표소개</a><a href="#founder" data-en>Founder</a>
+    <a href="#history" data-ko>연혁</a><a href="#history" data-en>History</a>
     <a href="#services" data-ko>사업영역</a><a href="#services" data-en>Services</a>
     <a href="#portfolio" data-ko>개발사례</a><a href="#portfolio" data-en>Work</a>
     <a href="#contact" data-ko>문의하기</a><a href="#contact" data-en>Contact</a>
@@ -360,6 +379,25 @@
   </div>
 </section>
 
+<section id="history" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker" data-ko>HISTORY</div>
+      <div class="kicker" data-en>HISTORY</div>
+      <h2><span data-ko>연혁</span><span data-en>Milestones</span></h2>
+      <p><span data-ko>대표 김수찬의 연구·경력 주요 이력입니다.</span><span data-en>Key milestones in the principal's research and career.</span></p>
+    </div>
+    <ul class="timeline">
+      <li class="tl-item"><div class="tl-year">1994</div><div class="tl-body"><h3><span data-ko>연세대학교 의공학 연구조교</span><span data-en>Research Assistant in Medical Engineering, Yonsei University</span></h3><p><span data-ko>생체신호 계측·전자기 계측 분야 연구 경력의 시작</span><span data-en>Start of a research career in biosignal and electromagnetic instrumentation</span></p></div></li>
+      <li class="tl-item"><div class="tl-year">2004–2015</div><div class="tl-body"><h3><span data-ko>한경국립대학교 강사·조교수·부교수</span><span data-en>Lecturer, Assistant and Associate Professor, Hankyong National University</span></h3></div></li>
+      <li class="tl-item"><div class="tl-year">2015</div><div class="tl-body"><h3><span data-ko>한경국립대학교 교수 임용</span><span data-en>Appointed Professor, Hankyong National University</span></h3><p><span data-ko>2015–2020년 한국한의학연구원 겸임연구원 겸직</span><span data-en>Adjunct Researcher at the Korea Institute of Oriental Medicine, 2015–2020</span></p></div></li>
+      <li class="tl-item"><div class="tl-year">2023–2025</div><div class="tl-body"><h3><span data-ko>라이프사이언스테크놀로지 기술이사(CTO)</span><span data-en>CTO, Life Science Technology</span></h3></div></li>
+      <li class="tl-item"><div class="tl-year">2024</div><div class="tl-body"><h3><span data-ko>특허 등록 시작</span><span data-en>First patent registrations</span></h3><p><span data-ko>전자기장 응용, 뇌파 동조 진동자, 생체신호 측정장치 등</span><span data-en>Electromagnetic-field applications, brainwave-entrainment oscillators, biosignal measurement devices</span></p></div></li>
+      <li class="tl-item"><div class="tl-year">2026</div><div class="tl-body"><h3><span data-ko>Cell, Frontiers in Psychology 등 논문 게재</span><span data-en>Papers in Cell and Frontiers in Psychology</span></h3></div></li>
+    </ul>
+  </div>
+</section>
+
 <section id="services">
   <div class="wrap">
     <div class="section-head">
@@ -426,8 +464,8 @@
         <img class="pf-img" src="assets/pemf_system.jpg" alt="2mT PEMF 자극 시스템 구성 렌더링: 제어기와 헬름홀츠 코일 / System rendering: controller and Helmholtz coil" loading="lazy">
         <span class="tag" data-ko>전자기 자극 · 전남대 납품 예정</span><span class="tag" data-en>EM Stimulation · Delivery Planned</span>
         <h3 data-ko>2mT PEMF 자극 시스템</h3><h3 data-en>2 mT PEMF Stimulation System</h3>
-        <p><span data-ko>Ø60 cm 헬름홀츠 코일 기반 2 mT 펄스 전자기장 자극 시스템. 10–60 Hz 가변 버스트, 전류 폐루프 제어, 48 VDC 공급기 포함. 전남대학교 납품 예정.</span>
-           <span data-en>2 mT pulsed EM field stimulation system built on a Ø60 cm Helmholtz coil: 10–60 Hz variable burst, closed-loop current control, 48 VDC supply included. Scheduled for delivery to Chonnam National University.</span></p>
+        <p><span data-ko>Ø60 cm 헬름홀츠 코일 기반 2 mT 펄스 전자기장 자극 시스템. 10–60 Hz 가변 버스트, 전류 폐루프 제어, 48 VDC 공급기 포함. 전남대학교 납품 예정, 경북대학교·동국대학교와 협업 중.</span>
+           <span data-en>2 mT pulsed EM field stimulation system built on a Ø60 cm Helmholtz coil: 10–60 Hz variable burst, closed-loop current control, 48 VDC supply included. Scheduled for delivery to Chonnam National University; collaborating with Kyungpook National University and Dongguk University.</span></p>
       </div>
     </div>
   </div>
