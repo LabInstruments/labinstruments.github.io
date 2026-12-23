@@ -335,7 +335,7 @@
     </div>
     <figure class="hero-figure">
       <img src="assets/pemf_system.jpg" width="1100" height="672" alt="2 mT PEMF 자극 시스템 이미지: 제어기와 헬름홀츠 코일 / 2 mT PEMF stimulation system: controller and Helmholtz coil">
-      <figcaption><span data-ko>직접 설계·제작한 2 mT PEMF 자극 시스템 <span style="white-space:nowrap">(3D 이미지)</span></span><span data-en>2 mT PEMF stimulation system we designed and built (3D rendering)</span></figcaption>
+      <figcaption><span data-ko>2 mT PEMF 자극 시스템 <span style="white-space:nowrap">(3D 이미지)</span></span><span data-en>2 mT PEMF stimulation system (3D rendering)</span></figcaption>
     </figure>
   </div>
 </section>
@@ -519,7 +519,7 @@
         </div>
         <div class="contact-row">
           <div class="label" data-ko>이메일</div><div class="label" data-en>Email</div>
-          <div class="value"><a href="mailto:sckim@hknu.ac.kr">sckim@hknu.ac.kr</a></div>
+          <div class="value"><a href="mailto:sckim@hknu.kr">sckim@hknu.kr</a></div>
         </div>
         <div class="contact-row">
           <div class="label" data-ko>전화</div><div class="label" data-en>Phone</div>
@@ -551,7 +551,7 @@
         </form>
         <div class="mail-help">
           <p><span data-ko>메일 앱이 열리지 않으면 주소를 복사해 보내주세요.</span><span data-en>If your mail app does not open, copy the address and email us.</span></p>
-          <button type="button" id="copyMail">sckim@hknu.ac.kr · <span data-ko>주소 복사</span><span data-en>Copy address</span></button>
+          <button type="button" id="copyMail">sckim@hknu.kr · <span data-ko>주소 복사</span><span data-en>Copy address</span></button>
           <span id="copyStatus" role="status"></span>
         </div>
       </div>
@@ -568,7 +568,7 @@
       <div class="legal">
         <span data-ko>상호: 랩인스트루먼츠(LAB INSTRUMENTS) · 대표: 김수찬</span><span data-en>LAB INSTRUMENTS · Principal: Kim, Soo Chan</span><br>
         <span data-ko>사업자등록번호: 178-05-03552</span><span data-en>Business Registration No. 178-05-03552</span><br>
-        <span data-ko>이메일: sckim@hknu.ac.kr · 전화: 031-670-5425</span><span data-en>Email: sckim@hknu.ac.kr · Tel: +82-31-670-5425</span>
+        <span data-ko>이메일: sckim@hknu.kr · 전화: 031-670-5425</span><span data-en>Email: sckim@hknu.kr · Tel: +82-31-670-5425</span>
       </div>
     </div>
     <div class="legal" style="text-align:right;">
@@ -605,8 +605,8 @@
     var en = document.body.classList.contains('lang-en');
     var out = document.getElementById('copyStatus');
     var ok = function(){ out.textContent = en ? 'Address copied.' : '주소를 복사했습니다.'; };
-    var fail = function(){ out.textContent = en ? 'Please copy it by hand: sckim@hknu.ac.kr' : '직접 복사해 주세요: sckim@hknu.ac.kr'; };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('sckim@hknu.ac.kr').then(ok, fail);
+    var fail = function(){ out.textContent = en ? 'Please copy it by hand: sckim@hknu.kr' : '직접 복사해 주세요: sckim@hknu.kr'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('sckim@hknu.kr').then(ok, fail);
     else fail();
   });
 
@@ -619,7 +619,7 @@
       var msg = document.getElementById('inqMsg').value.trim();
       var subject = encodeURIComponent('[랩인스트루먼츠 문의] ' + (org || name || '신규 문의'));
       var body = encodeURIComponent('이름/소속: ' + name + (org ? ' / ' + org : '') + '\n\n문의 내용:\n' + msg);
-      window.location.href = 'mailto:sckim@hknu.ac.kr?subject=' + subject + '&body=' + body;
+      window.location.href = 'mailto:sckim@hknu.kr?subject=' + subject + '&body=' + body;
     });
   }
 </script>
