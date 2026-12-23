@@ -201,12 +201,7 @@
   .cta-panel h3{margin:0 0 12px;font-size:1.25rem;}
   .cta-panel p{margin:0 0 22px;color:rgba(255,255,255,0.9);font-size:.94rem;}
   .cta-panel .btn-ghost{background:#fff;color:var(--navy);border:none;cursor:pointer;font-size:.95rem;}
-  #inquiryForm{display:flex;flex-direction:column;gap:10px;margin-bottom:0;}
-  #inquiryForm input,#inquiryForm textarea{
-    width:100%;border:none;border-radius:8px;padding:11px 13px;font-size:.9rem;
-    font-family:inherit;background:rgba(255,255,255,0.95);color:var(--ink);resize:vertical;
-  }
-  #inquiryForm input:focus,#inquiryForm textarea:focus{outline:2px solid rgba(255,255,255,0.7);}
+  .form-link{width:100%;justify-content:center;}
 
   footer{background:var(--navy);color:#c9d6e0;padding:40px 0 28px;font-size:.82rem;}
   .footer-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;}
@@ -273,6 +268,13 @@
   .contact-grid>*,.about-grid>*,.hero-inner>*{min-width:0;}
   .contact-row .value{min-width:0;overflow-wrap:anywhere;}
   @media (max-width:560px){.contact-card{padding:24px 20px;}.contact-row .label{flex-basis:76px;}.cta-panel{padding:30px 22px;}.hero h1 br{display:none;}h1{font-size:1.85rem;}}
+  .src{color:var(--teal-2);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;}
+  .steps li{border-top:2px solid var(--teal);padding-top:16px;}
+  .steps b{font-size:.9rem;color:var(--teal-2);}
+  .steps h3{margin:4px 0 6px;font-size:1.1rem;color:var(--navy);}
+  .steps p{margin:0;font-size:.9rem;color:var(--muted);}
+  @media (max-width:860px){.steps{grid-template-columns:1fr;gap:18px;}}
 </style>
 </head>
 <body>
@@ -283,13 +285,13 @@
       <img src="assets/logo.png" alt="LAB INSTRUMENTS logo">
     </div>
     <nav class="links" id="navLinks">
+      <a href="#services" data-ko>사업영역</a><a href="#services" data-en>Services</a>
+      <a href="#portfolio" data-ko>개발사례</a><a href="#portfolio" data-en>Work</a>
       <a href="#about" data-ko>회사소개</a><a href="#about" data-en>About</a>
       <a href="#founder" data-ko>대표소개</a><a href="#founder" data-en>Founder</a>
       <!-- [HIDDEN 2026-12-13] 연혁 메뉴 링크: 다시 쓰려면 주석 해제
       <a href="#history" data-ko>연혁</a><a href="#history" data-en>History</a>
       -->
-      <a href="#services" data-ko>사업영역</a><a href="#services" data-en>Services</a>
-      <a href="#portfolio" data-ko>개발사례</a><a href="#portfolio" data-en>Work</a>
       <a href="#contact" data-ko>문의하기</a><a href="#contact" data-en>Contact</a>
     </nav>
     <div style="display:flex;align-items:center;gap:10px;">
@@ -298,13 +300,13 @@
     </div>
   </div>
   <nav class="mobile-links" id="mobileLinks">
+    <a href="#services" data-ko>사업영역</a><a href="#services" data-en>Services</a>
+    <a href="#portfolio" data-ko>개발사례</a><a href="#portfolio" data-en>Work</a>
     <a href="#about" data-ko>회사소개</a><a href="#about" data-en>About</a>
     <a href="#founder" data-ko>대표소개</a><a href="#founder" data-en>Founder</a>
     <!-- [HIDDEN 2026-12-13] 연혁 메뉴 링크: 다시 쓰려면 주석 해제
       <a href="#history" data-ko>연혁</a><a href="#history" data-en>History</a>
       -->
-    <a href="#services" data-ko>사업영역</a><a href="#services" data-en>Services</a>
-    <a href="#portfolio" data-ko>개발사례</a><a href="#portfolio" data-en>Work</a>
     <a href="#contact" data-ko>문의하기</a><a href="#contact" data-en>Contact</a>
   </nav>
 </header>
@@ -339,90 +341,6 @@
     </figure>
   </div>
 </section>
-
-<section id="about" class="alt">
-  <div class="wrap about-grid">
-    <div>
-      <h2><span data-ko>원리로 설계하고,<br>실측으로 증명합니다</span><span data-en>Designed from first principles,<br>proven by measurement</span></h2>
-      <p style="color:var(--muted);margin:0;">
-        <span data-ko>랩인스트루먼츠는 대학 전자공학 연구실에서 쌓아온 생체 계측·신호 처리 하드웨어·소프트웨어 노하우를 바탕으로 설립된 정밀 계측 엔지니어링 회사입니다. 표준 장비로는 해결하기 어려운 특수 목적 계측 문제를 대학 연구실, 기업 R&amp;D 부서와 함께 해결합니다.</span>
-        <span data-en>LAB INSTRUMENTS is a precision instrumentation engineering company built on decades of hardware and software expertise in biosignal measurement and signal processing developed within a university electronic engineering research lab. We work alongside university labs and corporate R&amp;D teams to solve special-purpose measurement problems that standard equipment can't address.</span>
-      </p>
-      <div class="stat-row">
-        <div class="stat"><b>32<span data-ko>년</span></b><span data-ko>계측·신호처리 연구 경력</span><span data-en>Years in signal research</span></div>
-        <div class="stat"><b>148+</b><span data-ko>논문·학회 발표 실적</span><span data-en>Papers &amp; presentations</span></div>
-        <div class="stat"><b>1:1</b><span data-ko>맞춤 설계 대응</span><span data-en>Tailored engagement</span></div>
-      </div>
-    </div>
-    <div>
-      <h3 data-ko>이런 팀과 함께합니다</h3>
-      <h3 data-en>Who we work with</h3>
-      <ul class="fact-list">
-        <li><span data-ko><strong>대학 연구실</strong> — 전자전기, 의공학, 생명과학, 기계공학 등 맞춤형 정밀 계측 시스템과 제어 소프트웨어가 필요한 교수 및 연구원</span>
-            <span data-en><strong>University labs</strong> — Faculty and researchers in EE, biomedical, life science, and mechanical engineering who need custom precision measurement systems and control software</span></li>
-        <li><span data-ko><strong>국공립 및 기업 R&amp;D 연구소</strong> — 특수 목적 계측 장비 개발, 시제품 제작, 기술 자문이 필요한 연구 기관</span>
-            <span data-en><strong>Public &amp; corporate R&amp;D labs</strong> — Research institutions that need special-purpose instrumentation, prototyping, and technical consulting</span></li>
-        <li><span data-ko><strong>의료/바이오 임상 연구진</strong> — 생체 신호 획득 및 데이터 분석 장비의 커스텀 개발이 필요한 병원 및 바이오 벤처</span>
-            <span data-en><strong>Medical &amp; bio-clinical researchers</strong> — Hospitals and bio ventures needing custom biosignal acquisition and analysis equipment</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="founder">
-  <div class="wrap about-grid">
-    <div>
-      <h2><span data-ko>김수찬 - 대표</span><span data-en>Soochan Kim - Principal</span></h2>
-      <p style="color:var(--muted);margin:0 0 20px;">
-        <span data-ko>한경국립대학교 전자공학과 교수(2015년~현재)로, 안구운동·생체신호 계측과 인간-컴퓨터 상호작용(HCI)을 연구합니다. 한국한의학연구원 겸임연구원(2015~2020)과 라이프사이언스테크놀로지 기술이사(CTO, 2023~2025)를 겸직했습니다.</span>
-        <span data-en>Professor in the Department of Electronic Engineering, Hankyong National University (since 2015), researching eye-movement and biosignal measurement and human-computer interaction. He also served as an Adjunct Researcher at the Korea Institute of Oriental Medicine (2015–2020) and CTO of Life Science Technology (2023–2025).</span>
-      </p>
-      <ul class="fact-list">
-        <li><span data-ko><strong>연구 경력 32년</strong> — 1994년부터 생체신호 계측·전자기 계측 분야 연구 지속 (연세대·RPI·존스홉킨스·한경국립대)</span>
-            <span data-en><strong>32 years in research</strong> — Continuous work in biosignal and electromagnetic instrumentation since 1994, across Yonsei, RPI, Johns Hopkins, and Hankyong National University</span></li>
-        <li><span data-ko><strong>논문·발표 148편 이상</strong> — SCI(E)급 국제저널 49편을 포함해 국내외 저널·학회에 1994~2026년 지속 발표 (2026년 Cell, Frontiers in Psychology 등 최근 게재 포함)</span>
-            <span data-en><strong>148+ papers &amp; presentations</strong> — Including 49 international journal articles, published continuously from 1994 to 2026, most recently in Cell and Frontiers in Psychology (2026)</span></li>
-        <li><span data-ko><strong>특허 5건 이상</strong> — 전자기장 응용, 뇌파 동조 진동자, 생체신호 측정장치 등 특허 등록</span>
-            <span data-en><strong>5+ patents</strong> — Covering electromagnetic-field applications, brainwave-entrainment oscillators, and biosignal measurement devices</span></li>
-        <li><span data-ko><strong>학회 활동</strong> — IEEE EMBS, 대한의용생체공학회, 한국전자파학회, 대한전자공학회, 한국정보기술학회 회원, 학회지 편집이사 및 공학인증 평가위원 역임</span>
-            <span data-en><strong>Professional societies</strong> — IEEE EMBS, Korean Society of Medical &amp; Biological Engineering, KIEES, IEIE, KIIT; served as journal editorial board member and engineering-accreditation evaluator</span></li>
-        <li><span data-ko><strong>수상</strong> — 대한전자공학회 논문상, 한국과학재단 박사후연구원 펠로우십, Whitaker Foundation Conference Award</span>
-            <span data-en><strong>Honors</strong> — Paper Award, IEIE; Postdoctoral Fellowship, Korea Science &amp; Engineering Foundation; Whitaker Foundation Conference Award</span></li>
-      </ul>
-    </div>
-    <div>
-      <h3><span data-ko>주요 연구 · 핵심 기술</span><span data-en>Research &amp; Core Technologies</span></h3>
-      <ul class="fact-list">
-        <li><span data-ko><strong>생체전자기 자극</strong> — 고전류 펄스 구동(SiC 전력소자·전류 폐루프 제어), 헬름홀츠 코일 설계, 인체 자기감각(magnetoreception) 연구</span><span data-en><strong>Bioelectromagnetic stimulation</strong> — High-current pulsed drive (SiC power devices, closed-loop current control), Helmholtz coil design, and human magnetoreception research</span></li>
-        <li><span data-ko><strong>안구·동공 추적</strong> — 영상 기반 안구운동 계측(videooculography)과 전정기능 검사, 동공반사(PLR) 정량 분석</span><span data-en><strong>Eye and pupil tracking</strong> — Videooculography, vestibular-function testing, and quantitative analysis of the pupillary light reflex (PLR)</span></li>
-        <li><span data-ko><strong>저잡음 다채널 생체신호 계측</strong> — EEG·ECG·EMG·PPG·생체임피던스·피부전기전도도용 아날로그 프론트엔드와 신호처리</span><span data-en><strong>Low-noise multichannel biosignal acquisition</strong> — Analog front ends and signal processing for EEG, ECG, EMG, PPG, bioimpedance, and electrochemical skin conductance</span></li>
-        <li><span data-ko><strong>무선 계측 임베디드 시스템</strong> — nRF52·STM32 기반 실시간 수집·제어, 하드웨어와 신호처리 소프트웨어 통합 설계</span><span data-en><strong>Wireless embedded instrumentation</strong> — Real-time acquisition and control on nRF52 and STM32, with hardware and signal-processing software designed together</span></li>
-        <li><span data-ko><strong>mmWave 레이더 비접촉 생체신호 측정</strong> — 몸에 닿지 않고 호흡을 측정하는 기술 (연구 중)</span><span data-en><strong>Contactless vital sensing with mmWave radar</strong> — Measuring respiration without touching the body (in research)</span></li>
-      </ul>
-      <p class="tool-line"><span data-ko>개발 도구</span><span data-en>Tools</span> C/C++ · Python · MATLAB · LabVIEW · Verilog · OpenCV · KiCad</p>
-    </div>
-  </div>
-</section>
-
-<!-- [HIDDEN 2026-12-13] 연혁(HISTORY) 섹션: 삭제하지 않고 보존. 다시 표시하려면 이 주석을 해제한다.
-<section id="history" class="alt">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker" data-ko>HISTORY</div>
-      <div class="kicker" data-en>HISTORY</div>
-      <h2><span data-ko>연혁</span><span data-en>Milestones</span></h2>
-      <p><span data-ko>대표 김수찬의 연구·경력 주요 이력입니다.</span><span data-en>Key milestones in the principal's research and career.</span></p>
-    </div>
-    <ul class="timeline">
-      <li class="tl-item"><div class="tl-year">1994</div><div class="tl-body"><h3><span data-ko>연세대학교 의공학 연구조교</span><span data-en>Research Assistant in Medical Engineering, Yonsei University</span></h3><p><span data-ko>생체신호 계측·전자기 계측 분야 연구 경력의 시작</span><span data-en>Start of a research career in biosignal and electromagnetic instrumentation</span></p></div></li>
-      <li class="tl-item"><div class="tl-year">2004–2015</div><div class="tl-body"><h3><span data-ko>한경국립대학교 전임강사·조교수·부교수</span><span data-en>Full time Lecturer, Assistant and Associate Professor, Hankyong National University</span></h3></div></li>
-      <li class="tl-item"><div class="tl-year">2015</div><div class="tl-body"><h3><span data-ko>한경국립대학교 교수 임용</span><span data-en>Appointed Professor, Hankyong National University</span></h3><p><span data-ko>2015–2020년 한국한의학연구원 겸임연구원 겸직</span><span data-en>Adjunct Researcher at the Korea Institute of Oriental Medicine, 2015–2020</span></p></div></li>
-      <li class="tl-item"><div class="tl-year">2023–2025</div><div class="tl-body"><h3><span data-ko>라이프사이언스테크놀로지 기술이사(CTO)</span><span data-en>CTO, Life Science Technology</span></h3></div></li>
-      <li class="tl-item"><div class="tl-year">2026</div><div class="tl-body"><h3><span data-ko>Cell, Frontiers in Psychology 등 논문 게재</span><span data-en>Papers in Cell and Frontiers in Psychology</span></h3></div></li>
-    </ul>
-  </div>
-</section>
-[/HIDDEN 연혁] -->
 
 <section id="services">
   <div class="wrap">
@@ -505,6 +423,106 @@
   </div>
 </section>
 
+<section id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span data-ko>이렇게 진행합니다</span><span data-en>How It Works</span></h2>
+      <p><span data-ko>납기와 보증 조건은 프로젝트마다 협의해 정합니다.</span><span data-en>Schedule and warranty terms are agreed for each project.</span></p>
+    </div>
+    <ol class="steps">
+      <li><b>1</b><h3><span data-ko>문의</span><span data-en>Inquiry</span></h3><p><span data-ko>측정하려는 신호와 필요한 성능을 알려주세요.</span><span data-en>Tell us the signal and the performance you need.</span></p></li>
+      <li><b>2</b><h3><span data-ko>검토</span><span data-en>Review</span></h3><p><span data-ko>구현 방법과 범위를 검토해 제안합니다.</span><span data-en>We review the approach and scope, then make a proposal.</span></p></li>
+      <li><b>3</b><h3><span data-ko>설계</span><span data-en>Design</span></h3><p><span data-ko>회로, 펌웨어, 소프트웨어를 목적에 맞게 설계합니다.</span><span data-en>We design circuits, firmware, and software for your purpose.</span></p></li>
+      <li><b>4</b><h3><span data-ko>제작</span><span data-en>Build</span></h3><p><span data-ko>장비를 만들고 성능을 측정해 확인합니다.</span><span data-en>We build the device and measure its performance.</span></p></li>
+      <li><b>5</b><h3><span data-ko>납품</span><span data-en>Delivery</span></h3><p><span data-ko>장비를 전달하고 사용 방법을 안내합니다.</span><span data-en>We deliver the device and show you how to use it.</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap about-grid">
+    <div>
+      <h2><span data-ko>원리로 설계하고,<br>실측으로 증명합니다</span><span data-en>Designed from first principles,<br>proven by measurement</span></h2>
+      <p style="color:var(--muted);margin:0;">
+        <span data-ko>랩인스트루먼츠는 대학 전자공학 연구실에서 쌓아온 생체 계측·신호 처리 하드웨어·소프트웨어 노하우를 바탕으로 설립된 정밀 계측 엔지니어링 회사입니다. 표준 장비로는 해결하기 어려운 특수 목적 계측 문제를 대학 연구실, 기업 R&amp;D 부서와 함께 해결합니다.</span>
+        <span data-en>LAB INSTRUMENTS is a precision instrumentation engineering company built on decades of hardware and software expertise in biosignal measurement and signal processing developed within a university electronic engineering research lab. We work alongside university labs and corporate R&amp;D teams to solve special-purpose measurement problems that standard equipment can't address.</span>
+      </p>
+      <div class="stat-row">
+        <div class="stat"><b>32<span data-ko>년</span></b><span data-ko>계측·신호처리 연구 경력</span><span data-en>Years in signal research</span></div>
+        <div class="stat"><b>148+</b><span data-ko>논문·학회 발표 실적</span><span data-en>Papers &amp; presentations</span></div>
+        <div class="stat"><b>1:1</b><span data-ko>맞춤 설계 대응</span><span data-en>Tailored engagement</span></div>
+      </div>
+    </div>
+    <div>
+      <h3 data-ko>이런 팀과 함께합니다</h3>
+      <h3 data-en>Who we work with</h3>
+      <ul class="fact-list">
+        <li><span data-ko><strong>대학 연구실</strong> — 전자전기, 의공학, 생명과학, 기계공학 등 맞춤형 정밀 계측 시스템과 제어 소프트웨어가 필요한 교수 및 연구원</span>
+            <span data-en><strong>University labs</strong> — Faculty and researchers in EE, biomedical, life science, and mechanical engineering who need custom precision measurement systems and control software</span></li>
+        <li><span data-ko><strong>국공립 및 기업 R&amp;D 연구소</strong> — 특수 목적 계측 장비 개발, 시제품 제작, 기술 자문이 필요한 연구 기관</span>
+            <span data-en><strong>Public &amp; corporate R&amp;D labs</strong> — Research institutions that need special-purpose instrumentation, prototyping, and technical consulting</span></li>
+        <li><span data-ko><strong>의료/바이오 임상 연구진</strong> — 생체 신호 획득 및 데이터 분석 장비의 커스텀 개발이 필요한 병원 및 바이오 벤처</span>
+            <span data-en><strong>Medical &amp; bio-clinical researchers</strong> — Hospitals and bio ventures needing custom biosignal acquisition and analysis equipment</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="founder">
+  <div class="wrap about-grid">
+    <div>
+      <h2><span data-ko>김수찬 - 대표</span><span data-en>Soochan Kim - Principal</span></h2>
+      <p style="color:var(--muted);margin:0 0 20px;">
+        <span data-ko>한경국립대학교 전자공학과 교수(2015년~현재)로, 안구운동·생체신호 계측과 인간-컴퓨터 상호작용(HCI)을 연구합니다. 한국한의학연구원 겸임연구원(2015~2020)과 라이프사이언스테크놀로지 기술이사(CTO, 2023~2025)를 겸직했습니다.</span>
+        <span data-en>Professor in the Department of Electronic Engineering, Hankyong National University (since 2015), researching eye-movement and biosignal measurement and human-computer interaction. He also served as an Adjunct Researcher at the Korea Institute of Oriental Medicine (2015–2020) and CTO of Life Science Technology (2023–2025).</span>
+      </p>
+      <ul class="fact-list">
+        <li><span data-ko><strong>연구 경력 32년</strong> — 1994년부터 생체신호 계측·전자기 계측 분야 연구 지속 (연세대·RPI·존스홉킨스·한경국립대)</span>
+            <span data-en><strong>32 years in research</strong> — Continuous work in biosignal and electromagnetic instrumentation since 1994, across Yonsei, RPI, Johns Hopkins, and Hankyong National University</span></li>
+        <li><span data-ko><strong>논문·발표 148편 이상</strong> — SCI(E)급 국제저널 49편을 포함해 국내외 저널·학회에 1994~2026년 지속 발표 (2026년 Cell, Frontiers in Psychology 등 최근 게재 포함) <a class="src" href="https://sites.google.com/site/sckimproflle/publication" target="_blank" rel="noopener">논문 목록 보기</a></span>
+            <span data-en><strong>148+ papers &amp; presentations</strong> — Including 49 international journal articles, published continuously from 1994 to 2026, most recently in Cell and Frontiers in Psychology (2026) <a class="src" href="https://sites.google.com/site/sckimproflle/publication" target="_blank" rel="noopener">See publications</a></span></li>
+        <li><span data-ko><strong>특허 5건 이상</strong> — 전자기장 응용, 뇌파 동조 진동자, 생체신호 측정장치 등 특허 등록</span>
+            <span data-en><strong>5+ patents</strong> — Covering electromagnetic-field applications, brainwave-entrainment oscillators, and biosignal measurement devices</span></li>
+        <li><span data-ko><strong>학회 활동</strong> — IEEE EMBS, 대한의용생체공학회, 한국전자파학회, 대한전자공학회, 한국정보기술학회 회원, 학회지 편집이사 및 공학인증 평가위원 역임</span>
+            <span data-en><strong>Professional societies</strong> — IEEE EMBS, Korean Society of Medical &amp; Biological Engineering, KIEES, IEIE, KIIT; served as journal editorial board member and engineering-accreditation evaluator</span></li>
+        <li><span data-ko><strong>수상</strong> — 대한전자공학회 논문상, 한국과학재단 박사후연구원 펠로우십, Whitaker Foundation Conference Award</span>
+            <span data-en><strong>Honors</strong> — Paper Award, IEIE; Postdoctoral Fellowship, Korea Science &amp; Engineering Foundation; Whitaker Foundation Conference Award</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3><span data-ko>주요 연구 · 핵심 기술</span><span data-en>Research &amp; Core Technologies</span></h3>
+      <ul class="fact-list">
+        <li><span data-ko><strong>생체전자기 자극</strong> — 고전류 펄스 구동(SiC 전력소자·전류 폐루프 제어), 헬름홀츠 코일 설계, 인체 자기감각(magnetoreception) 연구</span><span data-en><strong>Bioelectromagnetic stimulation</strong> — High-current pulsed drive (SiC power devices, closed-loop current control), Helmholtz coil design, and human magnetoreception research</span></li>
+        <li><span data-ko><strong>안구·동공 추적</strong> — 영상 기반 안구운동 계측(videooculography)과 전정기능 검사, 동공반사(PLR) 정량 분석</span><span data-en><strong>Eye and pupil tracking</strong> — Videooculography, vestibular-function testing, and quantitative analysis of the pupillary light reflex (PLR)</span></li>
+        <li><span data-ko><strong>저잡음 다채널 생체신호 계측</strong> — EEG·ECG·EMG·PPG·생체임피던스·피부전기전도도용 아날로그 프론트엔드와 신호처리</span><span data-en><strong>Low-noise multichannel biosignal acquisition</strong> — Analog front ends and signal processing for EEG, ECG, EMG, PPG, bioimpedance, and electrochemical skin conductance</span></li>
+        <li><span data-ko><strong>무선 계측 임베디드 시스템</strong> — nRF52·STM32 기반 실시간 수집·제어, 하드웨어와 신호처리 소프트웨어 통합 설계</span><span data-en><strong>Wireless embedded instrumentation</strong> — Real-time acquisition and control on nRF52 and STM32, with hardware and signal-processing software designed together</span></li>
+        <li><span data-ko><strong>mmWave 레이더 비접촉 생체신호 측정</strong> — 몸에 닿지 않고 호흡을 측정하는 기술 (연구 중)</span><span data-en><strong>Contactless vital sensing with mmWave radar</strong> — Measuring respiration without touching the body (in research)</span></li>
+      </ul>
+      <p class="tool-line"><span data-ko>개발 도구</span><span data-en>Tools</span> C/C++ · Python · MATLAB · LabVIEW · Verilog · OpenCV · KiCad</p>
+    </div>
+  </div>
+</section>
+
+<!-- [HIDDEN 2026-12-13] 연혁(HISTORY) 섹션: 삭제하지 않고 보존. 다시 표시하려면 이 주석을 해제한다.
+<section id="history" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker" data-ko>HISTORY</div>
+      <div class="kicker" data-en>HISTORY</div>
+      <h2><span data-ko>연혁</span><span data-en>Milestones</span></h2>
+      <p><span data-ko>대표 김수찬의 연구·경력 주요 이력입니다.</span><span data-en>Key milestones in the principal's research and career.</span></p>
+    </div>
+    <ul class="timeline">
+      <li class="tl-item"><div class="tl-year">1994</div><div class="tl-body"><h3><span data-ko>연세대학교 의공학 연구조교</span><span data-en>Research Assistant in Medical Engineering, Yonsei University</span></h3><p><span data-ko>생체신호 계측·전자기 계측 분야 연구 경력의 시작</span><span data-en>Start of a research career in biosignal and electromagnetic instrumentation</span></p></div></li>
+      <li class="tl-item"><div class="tl-year">2004–2015</div><div class="tl-body"><h3><span data-ko>한경국립대학교 전임강사·조교수·부교수</span><span data-en>Full time Lecturer, Assistant and Associate Professor, Hankyong National University</span></h3></div></li>
+      <li class="tl-item"><div class="tl-year">2015</div><div class="tl-body"><h3><span data-ko>한경국립대학교 교수 임용</span><span data-en>Appointed Professor, Hankyong National University</span></h3><p><span data-ko>2015–2020년 한국한의학연구원 겸임연구원 겸직</span><span data-en>Adjunct Researcher at the Korea Institute of Oriental Medicine, 2015–2020</span></p></div></li>
+      <li class="tl-item"><div class="tl-year">2023–2025</div><div class="tl-body"><h3><span data-ko>라이프사이언스테크놀로지 기술이사(CTO)</span><span data-en>CTO, Life Science Technology</span></h3></div></li>
+      <li class="tl-item"><div class="tl-year">2026</div><div class="tl-body"><h3><span data-ko>Cell, Frontiers in Psychology 등 논문 게재</span><span data-en>Papers in Cell and Frontiers in Psychology</span></h3></div></li>
+    </ul>
+  </div>
+</section>
+[/HIDDEN 연혁] -->
+
 <section id="contact">
   <div class="wrap">
     <div class="section-head">
@@ -541,16 +559,11 @@
       <div class="cta-panel">
         <h3><span data-ko>프로젝트를 시작해볼까요?</span><span data-en>Let's start a project.</span></h3>
         <p><span data-ko>측정하려는 신호, 필요한 정확도, 원하는 인터페이스를 간단히 알려주시면 검토 후 이메일로 연락드립니다.</span><span data-en>Tell us what you need to measure, the accuracy required, and the interface you have in mind — we'll follow up by email after reviewing it.</span></p>
-        <form id="inquiryForm">
-          <input type="text" id="inqName" aria-label="이름 / Name" autocomplete="name" required placeholder="이름 / Name">
-          <input type="text" id="inqOrg" aria-label="소속 / Affiliation" autocomplete="organization" placeholder="소속(대학/기관) / Affiliation">
-          <textarea id="inqMsg" aria-label="문의 내용 / Message" rows="3" required placeholder="문의 내용 / What do you need?"></textarea>
-          <button type="submit" class="btn btn-ghost" style="width:100%;justify-content:center;border:none;">
-            <span data-ko>메일 앱으로 문의 보내기</span><span data-en>Send with Your Mail App</span>
-          </button>
-        </form>
+        <a class="btn btn-ghost form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdg13QYpNJmf16SY-X8kwmw7UpKNDHmxsU2NjV9mp_1l0OBHg/viewform" target="_blank" rel="noopener">
+          <span data-ko>문의 양식 작성하기</span><span data-en>Open the Inquiry Form</span>
+        </a>
         <div class="mail-help">
-          <p><span data-ko>메일 앱이 열리지 않으면 주소를 복사해 보내주세요.</span><span data-en>If your mail app does not open, copy the address and email us.</span></p>
+          <p><span data-ko>이메일로 보내실 분은 주소를 복사해 주세요.</span><span data-en>Prefer email? Copy the address below.</span></p>
           <button type="button" id="copyMail">sckim@hknu.kr · <span data-ko>주소 복사</span><span data-en>Copy address</span></button>
           <span id="copyStatus" role="status"></span>
         </div>
@@ -610,18 +623,6 @@
     else fail();
   });
 
-  var inquiryForm = document.getElementById('inquiryForm');
-  if (inquiryForm) {
-    inquiryForm.addEventListener('submit', function(e){
-      e.preventDefault();
-      var name = document.getElementById('inqName').value.trim();
-      var org = document.getElementById('inqOrg').value.trim();
-      var msg = document.getElementById('inqMsg').value.trim();
-      var subject = encodeURIComponent('[랩인스트루먼츠 문의] ' + (org || name || '신규 문의'));
-      var body = encodeURIComponent('이름/소속: ' + name + (org ? ' / ' + org : '') + '\n\n문의 내용:\n' + msg);
-      window.location.href = 'mailto:sckim@hknu.kr?subject=' + subject + '&body=' + body;
-    });
-  }
 </script>
 </body>
 </html>
