@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LAB INSTRUMENTS | 랩인스트루먼츠</title>
+<title>랩인스트루먼츠 | 맞춤형 계측기기 설계·제작 · LAB INSTRUMENTS</title>
 <meta name="description" content="랩인스트루먼츠 - 정밀 실험·계측 기기 맞춤 설계·제작, 엔지니어링 기술 자문, 계측 응용 소프트웨어 개발">
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -13,14 +13,16 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LAB INSTRUMENTS">
-<meta property="og:title" content="LAB INSTRUMENTS | 랩인스트루먼츠">
+<meta property="og:title" content="랩인스트루먼츠 | 맞춤형 계측기기 설계·제작">
 <meta property="og:description" content="맞춤형 정밀 계측 기기 설계·제작과 생체신호·전자기 계측 엔지니어링 자문">
-<meta property="og:image" content="https://labinstruments.github.io/assets/logo.jpg">
+<meta property="og:image" content="https://labinstruments.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://labinstruments.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="LAB INSTRUMENTS | 랩인스트루먼츠">
+<meta name="twitter:title" content="랩인스트루먼츠 | 맞춤형 계측기기 설계·제작">
 <meta name="twitter:description" content="맞춤형 정밀 계측 기기 설계·제작과 생체신호·전자기 계측 엔지니어링 자문">
-<meta name="twitter:image" content="https://labinstruments.github.io/assets/logo.jpg">
+<meta name="twitter:image" content="https://labinstruments.github.io/assets/og.jpg">
 
 <style>
   :root{
@@ -104,12 +106,6 @@
   .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px -8px rgba(0,168,150,0.6);}
   .btn-ghost{background:var(--card);color:var(--navy);border:1px solid var(--line);}
   .btn-ghost:hover{border-color:var(--teal);color:var(--teal-2);}
-  .hero-logo{
-    background:var(--card);border:1px solid var(--line);border-radius:22px;
-    padding:36px;box-shadow:0 20px 45px -22px rgba(10,37,64,0.28);
-    display:flex;align-items:center;justify-content:center;
-  }
-  .hero-logo img{width:100%;max-width:340px;}
 
   /* section shells */
   section{padding:84px 0;}
@@ -222,7 +218,6 @@
   @media (max-width:860px){
     .hero-inner,.about-grid,.contact-grid{grid-template-columns:1fr;}
     .hero-inner{gap:36px;}
-    .hero-logo{order:-1;padding:24px;}
     .card-grid,.audience-grid,.portfolio-grid{grid-template-columns:1fr 1fr;}
     .stat-row{grid-template-columns:repeat(3,1fr);}
     nav.links{display:none;}
@@ -253,6 +248,31 @@
   .tool-line span{font-weight:700;color:var(--teal-2);margin-right:8px;}
   .portfolio-card .tag[data-en],body.lang-en .portfolio-card .tag[data-ko]{display:none;}
   body.lang-en .portfolio-card .tag[data-en]{display:inline-block;}
+  body{word-break:keep-all;overflow-wrap:break-word;}
+  .stat-row{margin-top:26px;}
+  .hero-figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;box-shadow:0 20px 45px -22px rgba(10,37,64,0.28);}
+  .hero-figure img{width:100%;height:auto;border-radius:12px;}
+  .hero-figure figcaption{padding:12px 6px 2px;font-size:.85rem;color:var(--muted);text-align:center;}
+  .pf-feature{display:grid;grid-template-columns:1.1fr 1fr;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);margin-bottom:24px;}
+  .pf-feature>img{width:100%;height:100%;object-fit:cover;}
+  .pf-feature-body{padding:36px 34px;align-self:center;}
+  .pf-feature .card-field{margin:0 0 8px;padding:0;}
+  .pf-feature h3{margin:0 0 18px;font-size:1.4rem;color:var(--navy);}
+  .pf-feature dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 18px;font-size:.95rem;}
+  .pf-feature dt{font-weight:700;color:var(--navy);}
+  .pf-feature dd{margin:0;color:var(--muted);}
+  .pf-tall{grid-row:span 2;}
+  .pf-shot{position:relative;}
+  .pf-note{position:absolute;right:10px;top:10px;font-size:.75rem;font-weight:700;color:var(--navy);background:#fff;border-radius:999px;padding:4px 10px;}
+  .mail-help{margin-top:16px;text-align:center;}
+  .cta-panel .mail-help p{margin:0 0 8px;font-size:.85rem;color:#fff;}
+  .mail-help button{font:inherit;font-size:.88rem;font-weight:700;color:#fff;background:rgba(10,37,64,.35);border:1px solid rgba(255,255,255,.6);border-radius:8px;padding:9px 14px;cursor:pointer;}
+  #copyStatus{display:block;min-height:1.5em;margin-top:6px;font-size:.85rem;}
+  @media (max-width:860px){.pf-feature{grid-template-columns:1fr;}.pf-feature-body{padding:26px 22px;}}
+  @media (max-width:560px){.pf-tall{grid-row:auto;}}
+  .contact-grid>*,.about-grid>*,.hero-inner>*{min-width:0;}
+  .contact-row .value{min-width:0;overflow-wrap:anywhere;}
+  @media (max-width:560px){.contact-card{padding:24px 20px;}.contact-row .label{flex-basis:76px;}.cta-panel{padding:30px 22px;}.hero h1 br{display:none;}h1{font-size:1.85rem;}}
 </style>
 </head>
 <body>
@@ -297,8 +317,8 @@
         <span data-en>Custom Precision Instrumentation &amp; Engineering</span>
       </span>
       <h1>
-        <span data-ko>측정할 수 없던 신호를,<br>연구실의 도구로 만듭니다.</span>
-        <span data-en>Turning hard-to-measure signals<br>into tools your lab can rely on.</span>
+        <span data-ko>측정할 수 없던 신호를, <br>연구실의 도구로 만듭니다.</span>
+        <span data-en>Turning hard-to-measure signals <br>into tools your lab can rely on.</span>
       </h1>
       <p class="lead">
         <span data-ko>랩인스트루먼츠는 범용 장비로 측정하기 어려운 생체신호·전자기 신호를 위한 맞춤형 계측 기기와 소프트웨어를 설계·제작하고, 대학 및 기업 연구진에게 엔지니어링 기술 자문을 제공합니다.</span>
@@ -313,20 +333,19 @@
         </a>
       </div>
     </div>
-    <div class="hero-logo">
-      <img src="assets/logo.png" alt="LAB INSTRUMENTS">
-    </div>
+    <figure class="hero-figure">
+      <img src="assets/pemf_system.jpg" width="1100" height="672" alt="2 mT PEMF 자극 시스템 이미지: 제어기와 헬름홀츠 코일 / 2 mT PEMF stimulation system: controller and Helmholtz coil">
+      <figcaption><span data-ko>직접 설계·제작한 2 mT PEMF 자극 시스템 <span style="white-space:nowrap">(3D 이미지)</span></span><span data-en>2 mT PEMF stimulation system we designed and built (3D rendering)</span></figcaption>
+    </figure>
   </div>
 </section>
 
 <section id="about" class="alt">
   <div class="wrap about-grid">
     <div>
-      <div class="kicker" data-ko>ABOUT US</div>
-      <div class="kicker" data-en>ABOUT US</div>
       <h2><span data-ko>원리로 설계하고,<br>실측으로 증명합니다</span><span data-en>Designed from first principles,<br>proven by measurement</span></h2>
       <p style="color:var(--muted);margin:0;">
-        <span data-ko>랩인스트루먼츠는 대학 전자전기공학 연구실에서 쌓아온 생체 계측·신호 처리 하드웨어·소프트웨어 노하우를 바탕으로 설립된 정밀 계측 엔지니어링 회사입니다. 표준 장비로는 해결하기 어려운 특수 목적 계측 문제를 대학 연구실, 기업 R&amp;D 부서와 함께 해결합니다.</span>
+        <span data-ko>랩인스트루먼츠는 대학 전자공학 연구실에서 쌓아온 생체 계측·신호 처리 하드웨어·소프트웨어 노하우를 바탕으로 설립된 정밀 계측 엔지니어링 회사입니다. 표준 장비로는 해결하기 어려운 특수 목적 계측 문제를 대학 연구실, 기업 R&amp;D 부서와 함께 해결합니다.</span>
         <span data-en>LAB INSTRUMENTS is a precision instrumentation engineering company built on decades of hardware and software expertise in biosignal measurement and signal processing developed within a university electronic engineering research lab. We work alongside university labs and corporate R&amp;D teams to solve special-purpose measurement problems that standard equipment can't address.</span>
       </p>
       <div class="stat-row">
@@ -353,8 +372,6 @@
 <section id="founder">
   <div class="wrap about-grid">
     <div>
-      <div class="kicker" data-ko>FOUNDER</div>
-      <div class="kicker" data-en>FOUNDER</div>
       <h2><span data-ko>김수찬 - 대표</span><span data-en>Soochan Kim - Principal</span></h2>
       <p style="color:var(--muted);margin:0 0 20px;">
         <span data-ko>한경국립대학교 전자공학과 교수(2015년~현재)로, 안구운동·생체신호 계측과 인간-컴퓨터 상호작용(HCI)을 연구합니다. 한국한의학연구원 겸임연구원(2015~2020)과 라이프사이언스테크놀로지 기술이사(CTO, 2023~2025)를 겸직했습니다.</span>
@@ -449,10 +466,31 @@
 <section id="portfolio" class="alt">
   <div class="wrap">
     <div class="section-head">
-      <h2><span data-ko>개발 사례 분야</span><span data-en>Areas of Work</span></h2>
-      <p><span data-ko>랩인스트루먼츠의 역량이 적용되는 대표적인 개발 분야입니다.</span><span data-en>Representative domains where our engineering work is applied.</span></p>
+      <h2><span data-ko>개발 사례</span><span data-en>Our Work</span></h2>
+      <p><span data-ko>직접 만들어 납품한 장비와 주요 개발 분야입니다.</span><span data-en>A system we built and delivered, and the areas we develop in.</span></p>
     </div>
+    <article class="pf-feature">
+      <img src="assets/pemf_system.jpg" width="1100" height="672" loading="lazy" alt="2 mT PEMF 자극 시스템 이미지: 제어기와 헬름홀츠 코일 / 2 mT PEMF stimulation system: controller and Helmholtz coil">
+      <div class="pf-feature-body">
+        <div class="card-field"><span data-ko>전자기 자극 · PEMF 납품 완료</span><span data-en>EM Stimulation · PEMF Delivered</span></div>
+        <h3><span data-ko>2 mT PEMF 자극 시스템</span><span data-en>2 mT PEMF Stimulation System</span></h3>
+        <dl>
+          <dt><span data-ko>과제</span><span data-en>Need</span></dt><dd><span data-ko>2 mT 펄스 자기장 생성기</span><span data-en>2 mT pulsed magnetic field generator</span></dd>
+          <dt><span data-ko>해결</span><span data-en>Solution</span></dt><dd><span data-ko>Ø60 cm 헬름홀츠 코일과 제어기를 함께 설계하고, 전류 폐루프 제어로 자기장 세기를 조절</span><span data-en>A Ø60 cm Helmholtz coil and controller designed together, with closed-loop current control setting the field strength</span></dd>
+          <dt><span data-ko>결과</span><span data-en>Result</span></dt><dd><span data-ko>국내 대학에 납품</span><span data-en>Delivered to a university in Korea</span></dd>
+        </dl>
+      </div>
+    </article>
     <div class="portfolio-grid">
+      <div class="portfolio-card pf-tall">
+        <div class="pf-shot">
+          <img class="pf-img" src="assets/sw_gui_demo.jpg" alt="계측 소프트웨어 GUI 예시 화면(가상 이미지) / Illustrative instrumentation software GUI (mock image)" loading="lazy">
+          <span class="pf-note"><span data-ko>예시 화면</span><span data-en>Sample screen</span></span>
+        </div>
+        <span class="tag" data-ko>계측 소프트웨어</span><span class="tag" data-en>Measurement Software</span>
+        <h3 data-ko>계측 소프트웨어 · GUI</h3><h3 data-en>Instrumentation Software &amp; GUI</h3>
+        <p><span data-ko>데이터 시각화와 실험 자동화를 위한 모니터링 프로그램</span><span data-en>Monitoring applications for data visualization and experiment automation</span></p>
+      </div>
       <div class="portfolio-card">
         <span class="tag" data-ko>생체신호 계측</span><span class="tag" data-en>Biosignal Sensing</span>
         <h3 data-ko>생체신호 계측 모듈</h3><h3 data-en>Biosignal Acquisition Modules</h3>
@@ -462,19 +500,6 @@
         <span class="tag" data-ko>임베디드 시스템</span><span class="tag" data-en>Embedded Systems</span>
         <h3 data-ko>임베디드 제어·계측 시스템</h3><h3 data-en>Embedded Control &amp; Measurement</h3>
         <p><span data-ko>MCU 기반 실시간 데이터 수집 및 제어 펌웨어 개발</span><span data-en>MCU-based real-time data acquisition and control firmware</span></p>
-      </div>
-      <div class="portfolio-card">
-        <img class="pf-img" src="assets/sw_gui_demo.jpg" alt="계측 소프트웨어 GUI 예시 화면(가상 이미지) / Illustrative instrumentation software GUI (mock image)" loading="lazy">
-        <span class="tag" data-ko>계측 소프트웨어</span><span class="tag" data-en>Measurement Software</span>
-        <h3 data-ko>계측 소프트웨어 · GUI</h3><h3 data-en>Instrumentation Software &amp; GUI</h3>
-        <p><span data-ko>데이터 시각화와 실험 자동화를 위한 모니터링 프로그램</span><span data-en>Monitoring applications for data visualization and experiment automation</span></p>
-      </div>
-      <div class="portfolio-card">
-        <img class="pf-img" src="assets/pemf_system.jpg" alt="2mT PEMF 자극 시스템 구성 렌더링: 제어기와 헬름홀츠 코일 / System rendering: controller and Helmholtz coil" loading="lazy">
-        <span class="tag" data-ko>전자기 자극 · PEMF 납품 완료</span><span class="tag" data-en>EM Stimulation · PEMF Delivered</span>
-        <h3 data-ko>2mT PEMF 자극 시스템</h3><h3 data-en>2 mT PEMF Stimulation System</h3>
-        <p><span data-ko>Ø60 cm 헬름홀츠 코일 기반 2 mT 펄스 전자기장 자극 시스템. 10–60 Hz 가변 버스트, 전류 폐루프 제어. 국내 대학에 납품.</span>
-           <span data-en>2 mT pulsed EM field stimulation system built on a Ø60 cm Helmholtz coil: 10–60 Hz variable burst, closed-loop current control. Delivered to a university in Korea.</span></p>
       </div>
     </div>
   </div>
@@ -506,7 +531,7 @@
         </div>
         <div class="contact-row">
           <div class="label" data-ko>사업장</div><div class="label" data-en>Office</div>
-          <div class="value"><span data-ko>경기도 평택시 현신3길 75</span><span data-en>Pyeongtaek-si, Gyeonggi-do Hyunshin 3-gil 75</span></div>
+          <div class="value"><span data-ko>경기도 평택시 현신3길 75</span><span data-en>75 Hyeonsin 3-gil, Pyeongtaek-si, Gyeonggi-do, Korea</span></div>
         </div>
         <div class="contact-row">
           <div class="label" data-ko>LinkedIn</div><div class="label" data-en>LinkedIn</div>
@@ -517,16 +542,18 @@
         <h3><span data-ko>프로젝트를 시작해볼까요?</span><span data-en>Let's start a project.</span></h3>
         <p><span data-ko>측정하려는 신호, 필요한 정확도, 원하는 인터페이스를 간단히 알려주시면 검토 후 이메일로 연락드립니다.</span><span data-en>Tell us what you need to measure, the accuracy required, and the interface you have in mind — we'll follow up by email after reviewing it.</span></p>
         <form id="inquiryForm">
-          <input type="text" id="inqName" required placeholder="이름 / Name">
-          <input type="text" id="inqOrg" placeholder="소속(대학/기관) / Affiliation">
-          <textarea id="inqMsg" rows="3" required placeholder="문의 내용 / What do you need?"></textarea>
+          <input type="text" id="inqName" aria-label="이름 / Name" autocomplete="name" required placeholder="이름 / Name">
+          <input type="text" id="inqOrg" aria-label="소속 / Affiliation" autocomplete="organization" placeholder="소속(대학/기관) / Affiliation">
+          <textarea id="inqMsg" aria-label="문의 내용 / Message" rows="3" required placeholder="문의 내용 / What do you need?"></textarea>
           <button type="submit" class="btn btn-ghost" style="width:100%;justify-content:center;border:none;">
-            <span data-ko>문의 내용 보내기</span><span data-en>Send Inquiry</span>
+            <span data-ko>메일 앱으로 문의 보내기</span><span data-en>Send with Your Mail App</span>
           </button>
         </form>
-        <a href="mailto:sckim@hknu.ac.kr" style="display:block;text-align:center;margin-top:14px;font-size:.85rem;color:rgba(255,255,255,0.85);">
-          <span data-ko>또는 이메일로 바로 문의: sckim@hknu.ac.kr</span><span data-en>Or email us directly: sckim@hknu.ac.kr</span>
-        </a>
+        <div class="mail-help">
+          <p><span data-ko>메일 앱이 열리지 않으면 주소를 복사해 보내주세요.</span><span data-en>If your mail app does not open, copy the address and email us.</span></p>
+          <button type="button" id="copyMail">sckim@hknu.ac.kr · <span data-ko>주소 복사</span><span data-en>Copy address</span></button>
+          <span id="copyStatus" role="status"></span>
+        </div>
       </div>
     </div>
   </div>
@@ -545,7 +572,7 @@
       </div>
     </div>
     <div class="legal" style="text-align:right;">
-      <span data-ko>경기도 평택시 현신3길 75</span><span data-en>Pyeongtaek-si, Gyeonggi-do Hyunshin 3-gil 75<br></span>
+      <span data-ko>경기도 평택시 현신3길 75</span><span data-en>75 Hyeonsin 3-gil, Pyeongtaek-si, Gyeonggi-do, Korea<br></span>
     </div>
   </div>
   <div class="wrap copyright">© 2026 LAB INSTRUMENTS. All rights reserved.</div>
@@ -572,6 +599,15 @@
       menuToggle.setAttribute('aria-expanded', 'false');
       menuToggle.textContent = '☰';
     });
+  });
+
+  document.getElementById('copyMail').addEventListener('click', function(){
+    var en = document.body.classList.contains('lang-en');
+    var out = document.getElementById('copyStatus');
+    var ok = function(){ out.textContent = en ? 'Address copied.' : '주소를 복사했습니다.'; };
+    var fail = function(){ out.textContent = en ? 'Please copy it by hand: sckim@hknu.ac.kr' : '직접 복사해 주세요: sckim@hknu.ac.kr'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('sckim@hknu.ac.kr').then(ok, fail);
+    else fail();
   });
 
   var inquiryForm = document.getElementById('inquiryForm');
